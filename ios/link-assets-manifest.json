@@ -1,0 +1,61 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/fonts/Poppins-Bold.ttf",
+      "sha1": "45dc28c425c3ee2237440bf9cb926753c5aa3b5c"
+    },
+    {
+      "path": "assets/fonts/Poppins-Light.ttf",
+      "sha1": "3463374351473d252d82eb34761298426fa0e113"
+    },
+    {
+      "path": "assets/fonts/Poppins-Medium.ttf",
+      "sha1": "01be8feaed323d19eeccf16fd79ea3b74206cfdb"
+    },
+    {
+      "path": "assets/fonts/Poppins-Regular.ttf",
+      "sha1": "58ca484f2ec5b8817a63136af362e1db1d29d49e"
+    },
+    {
+      "path": "assets/fonts/Poppins-SemiBold.ttf",
+      "sha1": "c58d147b4cab73fa650aa9ac47044772c794ae42"
+    },
+    {
+      "path": "assets/fonts/Roboto-Bold.ttf",
+      "sha1": "013f1bbcbbd80991a5f00fca52a90d0d7ab8b81f"
+    },
+    {
+      "path": "assets/fonts/Roboto-BoldItalic.ttf",
+      "sha1": "41985122ae0d78676ac1eb30edde89606bdbe531"
+    },
+    {
+      "path": "assets/fonts/Roboto-Italic.ttf",
+      "sha1": "20420db4e13d654cbe22b5fba6296c78a6360537"
+    },
+    {
+      "path": "assets/fonts/Roboto-Medium.ttf",
+      "sha1": "fddc8b1c688ef3baed0d5a46abf5f01f0edaf02b"
+    },
+    {
+      "path": "assets/fonts/Roboto-MediumItalic.ttf",
+      "sha1": "b13559734aa602f9a1bddb8b5be72d7036858716"
+    },
+    {
+      "path": "assets/fonts/Roboto-Regular.ttf",
+      "sha1": "84d102488738b0ebbc7a5087973effbd54c95bd5"
+    },
+    {
+      "path": "assets/fonts/Speedee_A_Bd.ttf",
+      "sha1": "544a1f5c20f0b9d0b96810e99d50113f7156d49c"
+    },
+    {
+      "path": "assets/fonts/Speedee_A_Lt.ttf",
+      "sha1": "86e968bbc2f842ca45d71e42f4867e8dee33b607"
+    },
+    {
+      "path": "assets/fonts/Speedee_A_Rg.ttf",
+      "sha1": "45f85d4a30b0e0b7618870c44fce1ec53bed90f3"
+    }
+  ]
+}
